@@ -8,7 +8,8 @@ Our branch structure will consist of the following:
 Our team will plan on developing our app on individual feature branches. 
 
 ## Deployment:
-We will deploy automatically from our deployment branch. 
+We will deploy automatically from our deployment branch. <br/>
+Deployment platform tbd. 
 
 ## Initial Development Plans:
 We will plan to mob program our app until the connection point between the front and backends are developed. After that, the collective org will split off and develop front and backends respectively. 
