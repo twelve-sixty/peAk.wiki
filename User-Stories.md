@@ -2,7 +2,7 @@
 
 * As a user, I want to see the groups of people attending meetups at a specific resort. 
 
-* As a user, I’d like to pick a particular kind of group with which to attend meetups so that 
+* As a user, I’d like to pick a particular kind of group with which to attend meetups so that I can enjoy the slopes with people who have common interests.
 
 * As a user, I want to be able to message other group mates so that I can coordinate trip details with other users. 
 
