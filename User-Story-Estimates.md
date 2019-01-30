@@ -70,6 +70,7 @@ As a user, I want to have some form of navigation besides the back arrow. I want
 * Time: 
     * 2/5
 
+<br/>
 
 # Developers
 
