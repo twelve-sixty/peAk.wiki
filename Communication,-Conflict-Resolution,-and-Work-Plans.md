@@ -11,4 +11,9 @@ If two teammates experience conflict, we want those two to first take a period t
 We will assign and accepts tasks via Trello. At the start of development we will identify those tasks that will require the most work / challenge and try to split those tasks up as evenly as we can. If during our development sprint we find that we can’t overcome technical blockers in our assigned tasks, we request to pair program with one another or pass the task off to someone else to continue building out our app. 
 
 # Git Process: 
-
+* Pull new feature branches off of a development branch
+* Merge feature branches to the development branch 
+* If the development branch gets updated and we need those new features right away on our own feature branch, pull development updates into our current feature branch immediately
+* Once development is in a working state, we will decide as a team to merge development up to master. 
+* We will not pull from master when making feature branches 
+* We will deploy from master
