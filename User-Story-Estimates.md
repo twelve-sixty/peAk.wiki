@@ -12,7 +12,7 @@ As a user, I want to see the groups of people attending meetups at a specific re
 ***
 
 
-As a user, I’d like to pick a particular kind of group with which to attend meetups so that 
+As a user, I’d like to pick a particular kind of group with which to attend meetups so that I can enjoy the slopes with people who have common interests.
 * Technical approach :
     * Check box to filter categories for users
     * Only rendering groups based on category preferred
